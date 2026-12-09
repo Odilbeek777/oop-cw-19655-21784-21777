@@ -1,6 +1,5 @@
-package commands;
+package command;
 
-// Command pattern: every customisation is an object that can be done and undone.
 public interface Command {
 
     void execute();

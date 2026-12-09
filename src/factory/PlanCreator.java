@@ -9,7 +9,7 @@ public abstract class PlanCreator {
     public Subscription orderPlan() {
         Subscription plan = createPlan();
         if (plan == null) {
-            throw new IllegalStateException("The plan can not be created ");
+            throw new IllegalStateException("The plan could not be created.");
         }
         return plan;
     }

@@ -9,13 +9,13 @@ public abstract class BasePlan implements Subscription {
 
     protected BasePlan(String name, double price, int maxScreens, String videoQuality) {
         if (name == null || name.isBlank()) {
-            throw new IllegalArgumentException("Plan name must not be empty");
+            throw new IllegalArgumentException("Plan name must not be empty.");
         }
         if (price <= 0) {
-            throw new IllegalArgumentException("Plan price must be positive " + price);
+            throw new IllegalArgumentException("Plan price must be positive, got " + price);
         }
         if (maxScreens <= 0) {
-            throw new IllegalArgumentException("Number of screens must be positive " + maxScreens);
+            throw new IllegalArgumentException("Number of screens must be positive, got " + maxScreens);
         }
         this.name = name;
         this.price = price;
@@ -46,7 +46,7 @@ public abstract class BasePlan implements Subscription {
     }
 
     public String getPlanInfo() {
-        return String.format("%s - $%.2f/month, %s, up to %d screen %s",
+        return String.format("%s - $%.2f/month, %s, up to %d screen(s). %s",
                 getDescription(), price, videoQuality, maxScreens, getBenefits());
     }
 

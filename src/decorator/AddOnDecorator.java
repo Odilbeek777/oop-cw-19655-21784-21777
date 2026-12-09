@@ -25,13 +25,11 @@ public abstract class AddOnDecorator implements Subscription {
         return addOnPrice;
     }
 
-    // e.g. "Premium plan" -> "Premium plan + Ad-free"
     @Override
     public String getDescription() {
         return wrapped.getDescription() + " + " + name;
     }
 
-    // price of everything inside + this add-on
     @Override
     public double getPrice() {
         double total = wrapped.getPrice() + addOnPrice;

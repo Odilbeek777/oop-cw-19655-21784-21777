@@ -12,7 +12,6 @@ public class FamilySharingAddOn extends AddOnDecorator {
         super(wrapped, NAME, PRICE);
     }
 
-    // family sharing also shows how many people can use the account
     @Override
     public String getDescription() {
         return super.getDescription() + " (up to " + MAX_MEMBERS + " members)";

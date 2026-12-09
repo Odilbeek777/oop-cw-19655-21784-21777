@@ -8,7 +8,7 @@ public class SubscriptionOrder {
 
     public SubscriptionOrder(Subscription plan) {
         if (plan == null) {
-            throw new IllegalArgumentException("An order must start with a concrete plan");
+            throw new IllegalArgumentException("An order must start with a plan.");
         }
         this.subscription = plan;
         this.billingPeriod = BillingPeriod.MONTHLY;
@@ -22,7 +22,7 @@ public class SubscriptionOrder {
     public void setSubscription(Subscription subscription) {
         checkCanBeChanged();
         if (subscription == null) {
-            throw new IllegalArgumentException("Subscription must not be empty");
+            throw new IllegalArgumentException("Subscription must not be empty.");
         }
         this.subscription = subscription;
     }
@@ -34,7 +34,7 @@ public class SubscriptionOrder {
     public void setBillingPeriod(BillingPeriod billingPeriod) {
         checkCanBeChanged();
         if (billingPeriod == null) {
-            throw new IllegalArgumentException("Billing period must not be empty");
+            throw new IllegalArgumentException("Billing period must not be empty.");
         }
         this.billingPeriod = billingPeriod;
     }
@@ -75,7 +75,7 @@ public class SubscriptionOrder {
     private void checkCanBeChanged() {
         if (status != OrderStatus.IN_PROGRESS) {
             throw new IllegalStateException("This order is already " + status.name().toLowerCase()
-                    + " and cannot be changed");
+                    + " and cannot be changed.");
         }
     }
 }

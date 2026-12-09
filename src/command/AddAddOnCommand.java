@@ -1,4 +1,4 @@
-package commands;
+package command;
 
 import decorator.AdFreeAddOn;
 import decorator.ExtraStorageAddOn;
@@ -7,8 +7,6 @@ import decorator.OfflineDownloadAddOn;
 import subsModel.Subscription;
 import subsModel.SubscriptionOrder;
 
-// Adds one add-on to the order.
-// Before adding, it remembers the old subscription, so undo just puts it back.
 public class AddAddOnCommand implements Command {
 
     private final SubscriptionOrder order;
