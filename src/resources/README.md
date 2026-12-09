@@ -122,7 +122,7 @@ to the console, but a new channel (for example, e-mail or SMS) can be added as a
 
 | Git username | Student ID |
 |---|---|
-| Odilbeek777 | 19655 |
+| oop cw, Odilbek Sobirjonov (Odilbeek777) | 19655 |
 | Sunniybeliy | 21784 |
 | ikromovulugbek14-code | 21777 |
 
