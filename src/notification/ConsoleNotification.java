@@ -13,7 +13,7 @@ public class ConsoleNotification implements OrderObserver {
 
     public void setChannelName(String channelName) {
         if (channelName == null || channelName.isBlank()) {
-            System.out.println("Error: channel name cannot be empty.");
+            System.out.println("Error: channel name cannot be empty ");
         } else {
             this.channelName = channelName;
         }

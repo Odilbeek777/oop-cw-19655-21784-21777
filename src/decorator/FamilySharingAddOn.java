@@ -14,6 +14,6 @@ public class FamilySharingAddOn extends AddOnDecorator {
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " (up to " + MAX_MEMBERS + " members)";
+        return super.getDescription() + " (up to " + MAX_MEMBERS + " members in one family)";
     }
 }

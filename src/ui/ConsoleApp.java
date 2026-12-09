@@ -43,7 +43,7 @@ public class ConsoleApp {
 
     public void start() {
 
-        System.out.println("   Welcome to the App Subscription Service");
+        System.out.println("Welcome to the App Subscription Service");
 
         boolean running = true;
         while (running) {
@@ -57,7 +57,7 @@ public class ConsoleApp {
             }
         }
         printOrderHistory();
-        System.out.println("Thank you for using the App Subscription Service. Goodbye!");
+        System.out.println("GoodBye");
     }
 
     private void processOneOrder() {
@@ -211,6 +211,5 @@ public class ConsoleApp {
                     + order.getBillingPeriod().getDisplayName() + " | $"
                     + String.format("%.2f", order.getTotalPrice()) + " | " + order.getStatus());
         }
-        System.out.println("=================================");
     }
 }

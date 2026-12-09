@@ -33,6 +33,6 @@ public abstract class AddOnDecorator implements Subscription {
     @Override
     public double getPrice() {
         double total = wrapped.getPrice() + addOnPrice;
-        return Math.round(total * 100) / 100.0; // so we don't get 16.990000000000002
+        return Math.round(total * 100) / 100.0;
     }
 }

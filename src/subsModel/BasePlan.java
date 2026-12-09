@@ -12,10 +12,10 @@ public abstract class BasePlan implements Subscription {
             throw new IllegalArgumentException("Plan name must not be empty.");
         }
         if (price <= 0) {
-            throw new IllegalArgumentException("Plan price must be positive, got " + price);
+            throw new IllegalArgumentException("Plan price must be positive " + price);
         }
         if (maxScreens <= 0) {
-            throw new IllegalArgumentException("Number of screens must be positive, got " + maxScreens);
+            throw new IllegalArgumentException("Number of screens must be positive " + maxScreens);
         }
         this.name = name;
         this.price = price;

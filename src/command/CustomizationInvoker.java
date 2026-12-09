@@ -19,7 +19,7 @@ public class CustomizationInvoker {
 
     public CustomizationInvoker(SubscriptionOrder order) {
         if (order == null) {
-            throw new IllegalArgumentException("Invoker needs an order to work with.");
+            throw new IllegalArgumentException("Invoker needs an order to work with ");
         }
         this.order = order;
     }

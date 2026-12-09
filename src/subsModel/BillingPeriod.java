@@ -3,7 +3,7 @@ package subsModel;
 public enum BillingPeriod {
 
     MONTHLY("Monthly", 1, 0.0),
-    ANNUAL("Annual", 12, 0.20);
+    ANNUAL("Annual", 12, 0.25);
 
     private final String displayName;
     private final int months;

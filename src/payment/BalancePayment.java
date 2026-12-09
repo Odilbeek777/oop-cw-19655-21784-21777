@@ -1,8 +1,5 @@
 package payment;
 
-// Parent class for payment methods that pay from a balance (card, e-wallet).
-// The common code (balance, checks, rounding) is written here once,
-// so CardPayment and WalletPayment do not repeat it.
 public abstract class BalancePayment implements PaymentMethod {
     private double balance;
 
@@ -34,7 +31,7 @@ public abstract class BalancePayment implements PaymentMethod {
         if (amount <= 0) {
             throw new PaymentFailedException("Payment amount must be positive.");
         } else if (balance < amount) {
-            throw new PaymentFailedException(getMethodName() + " declined: not enough money.");
+            throw new PaymentFailedException(getMethodName() + " declined: not enough money in your balance.");
         } else {
             balance = roundToTwoDecimals(balance - amount);
             System.out.println("Paid $" + String.format("%.2f", amount) + " with " + getMethodName()
